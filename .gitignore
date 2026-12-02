@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\ncampusfix.db\nstatic/uploads/*\n!static/uploads/.gitkeep\n
